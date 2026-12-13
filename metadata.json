@@ -1,0 +1,6 @@
+{
+  "name": "TrackX",
+  "description": "Multi-vector scam and threat intelligence console for checking URLs, domains, email addresses, phone numbers, IP addresses, and crypto wallets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
