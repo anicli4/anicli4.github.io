@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://framerusercontent.com/images/GkyDSFxSIqqzLYJZO1WiOaTic.png?scale-down-to=1024&width=2752&height=1536" />
+<img width="1200" height="720" alt="GHBanner" src="https://framerusercontent.com/images/GkyDSFxSIqqzLYJZO1WiOaTic.png?scale-down-to=1024&width=2752&height=1536" />
 
   <h1>ThreatX</h2>
 
